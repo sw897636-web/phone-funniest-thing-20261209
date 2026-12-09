@@ -8,7 +8,7 @@ run writes exactly the same bytes.
 
 import os
 
-LINE = "Your alarm is set for 6 AM. I'll pretend I didn't hear it either."
+LINE = "Alarm set for 6 AM. I'll scream, you'll slap my face, and we'll repeat that every nine minutes. Sweet dreams."
 
 
 def main() -> None:
@@ -20,7 +20,7 @@ def main() -> None:
     path = os.path.join(out_dir, "entry.txt")
     os.makedirs(out_dir, exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(LINE + "\n")
+        f.write(LINE)
     print(path)
 
 
